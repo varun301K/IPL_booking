@@ -1,0 +1,323 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>IPL Ticket Booking 2026</title>
+
+    <!-- CSS CONNECTION -->
+    <link rel="stylesheet" href="./Style.css">
+
+    <!-- JavaScript CONNECTION -->
+    <script src="./app.js" defer></script>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">IPL <span>2026</span></div>
+
+            <ul class="nav-links">
+                <li><a href="#matches">Matches</a></li>
+                <li><a href="#booking">Book Ticket</a></li>
+                <li><a href="#my-bookings">My Bookings</a></li>
+                <li><a href="#guidelines">Guidelines</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <h1>Experience The Stadium Energy Live!</h1>
+
+                <p>
+                    Feel the excitement, support your favourite team
+                    and experience cricket like never before.
+                </p>
+
+                <a href="#matches" class="btn">Explore Matches</a>
+                <a href="#booking" class="btn btn-secondary">Book Tickets</a>
+            </div>
+        </section>
+
+        <!-- ABOUT IPL -->
+        <section class="section" id="about">
+            <h2>About IPL 2026</h2>
+
+            <p id="demo">
+                Welcome to the IPL Ticket Booking Portal.
+            </p>
+
+            <div class="teams-grid">
+                <div class="team-card">Chennai Super Kings</div>
+                <div class="team-card">Royal Challengers Bengaluru</div>
+                <div class="team-card">Mumbai Indians</div>
+                <div class="team-card">Kolkata Knight Riders</div>
+                <div class="team-card">Sunrisers Hyderabad</div>
+                <div class="team-card">Rajasthan Royals</div>
+                <div class="team-card">Delhi Capitals</div>
+                <div class="team-card">Punjab Kings</div>
+                <div class="team-card">Gujarat Titans</div>
+                <div class="team-card">Lucknow Super Giants</div>
+            </div>
+        </section>
+
+        <!-- MATCH SCHEDULE -->
+        <section class="section" id="matches">
+            <h2>Upcoming Matches</h2>
+
+            <div class="filter-container">
+                <label for="team-filter">Filter by team:</label>
+
+                <select id="team-filter">
+                    <option value="all">All Teams</option>
+                    <option value="CSK">Chennai Super Kings</option>
+                    <option value="RCB">Royal Challengers Bengaluru</option>
+                    <option value="MI">Mumbai Indians</option>
+                    <option value="KKR">Kolkata Knight Riders</option>
+                    <option value="SRH">Sunrisers Hyderabad</option>
+                    <option value="RR">Rajasthan Royals</option>
+                    <option value="DC">Delhi Capitals</option>
+                    <option value="PBKS">Punjab Kings</option>
+                    <option value="GT">Gujarat Titans</option>
+                    <option value="LSG">Lucknow Super Giants</option>
+                </select>
+            </div>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Match</th>
+                            <th>Teams</th>
+                            <th>Date & Time</th>
+                            <th>Venue</th>
+                            <th>General</th>
+                            <th>Premium</th>
+                            <th>VIP</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="match-list">
+
+                        <tr data-teams="CSK RCB">
+                            <td>01</td>
+                            <td>CSK vs RCB</td>
+                            <td>Sample Fixture</td>
+                            <td>Chennai</td>
+                            <td>₹800</td>
+                            <td>₹1800</td>
+                            <td>₹3500</td>
+                            <td>
+                                <button class="book-btn" data-match="CSK vs RCB">
+                                    Book
+                                </button>
+                            </td>
+                        </tr>
+
+                        <tr data-teams="MI KKR">
+                            <td>02</td>
+                            <td>MI vs KKR</td>
+                            <td>Sample Fixture</td>
+                            <td>Mumbai</td>
+                            <td>₹800</td>
+                            <td>₹1800</td>
+                            <td>₹3500</td>
+                            <td>
+                                <button class="book-btn" data-match="MI vs KKR">
+                                    Book
+                                </button>
+                            </td>
+                        </tr>
+
+                        <tr data-teams="SRH RR">
+                            <td>03</td>
+                            <td>SRH vs RR</td>
+                            <td>Sample Fixture</td>
+                            <td>Hyderabad</td>
+                            <td>₹800</td>
+                            <td>₹1800</td>
+                            <td>₹3500</td>
+                            <td>
+                                <button class="book-btn" data-match="SRH vs RR">
+                                    Book
+                                </button>
+                            </td>
+                        </tr>
+
+                        <tr data-teams="DC PBKS">
+                            <td>04</td>
+                            <td>DC vs PBKS</td>
+                            <td>Sample Fixture</td>
+                            <td>Delhi</td>
+                            <td>₹800</td>
+                            <td>₹1800</td>
+                            <td>₹3500</td>
+                            <td>
+                                <button class="book-btn" data-match="DC vs PBKS">
+                                    Book
+                                </button>
+                            </td>
+                        </tr>
+
+                        <tr data-teams="GT LSG">
+                            <td>05</td>
+                            <td>GT vs LSG</td>
+                            <td>Sample Fixture</td>
+                            <td>Ahmedabad</td>
+                            <td>₹800</td>
+                            <td>₹1800</td>
+                            <td>₹3500</td>
+                            <td>
+                                <button class="book-btn" data-match="GT vs LSG">
+                                    Book
+                                </button>
+                            </td>
+                        </tr>
+
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- BOOKING FORM -->
+        <section class="section" id="booking">
+            <h2>Book Your Tickets</h2>
+
+            <div class="booking-container">
+
+                <form id="booking-form">
+
+                    <label for="match">Select Match</label>
+                    <select id="match" required>
+                        <option value="">Choose Match</option>
+                        <option value="CSK vs RCB">CSK vs RCB</option>
+                        <option value="MI vs KKR">MI vs KKR</option>
+                        <option value="SRH vs RR">SRH vs RR</option>
+                        <option value="DC vs PBKS">DC vs PBKS</option>
+                        <option value="GT vs LSG">GT vs LSG</option>
+                    </select>
+
+                    <label for="stand">Select Stand</label>
+                    <select id="stand" required>
+                        <option value="">Choose Stand</option>
+                        <option value="General">General - ₹800</option>
+                        <option value="Premium">Premium - ₹1800</option>
+                        <option value="VIP">VIP - ₹3500</option>
+                    </select>
+
+                    <label for="quantity">Number of Tickets</label>
+                    <input
+                        type="number"
+                        id="quantity"
+                        min="1"
+                        max="10"
+                        value="1"
+                        required
+                    >
+
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" placeholder="Enter your name" required>
+
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" placeholder="Enter your email" required>
+
+                    <label for="phone">Phone Number</label>
+                    <input
+                        type="tel"
+                        id="phone"
+                        placeholder="Enter phone number"
+                        pattern="[0-9]{10}"
+                        maxlength="10"
+                        required
+                    >
+
+                    <button type="submit" class="btn">
+                        Confirm Booking
+                    </button>
+
+                </form>
+
+                <!-- BOOKING SUMMARY -->
+                <div class="booking-summary">
+                    <h3>Booking Summary</h3>
+
+                    <p>Match: <span id="summary-match">Not selected</span></p>
+                    <p>Stand: <span id="summary-stand">Not selected</span></p>
+                    <p>Quantity: <span id="summary-quantity">1</span></p>
+                    <h3>Total: ₹<span id="summary-total">0</span></h3>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- MY BOOKINGS -->
+        <section class="section" id="my-bookings">
+            <h2>My Bookings</h2>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Match</th>
+                            <th>Stand</th>
+                            <th>Tickets</th>
+                            <th>Total Amount</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="booking-records">
+                        <tr id="empty-bookings">
+                            <td colspan="5">No bookings yet.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- GUIDELINES -->
+        <section class="section" id="guidelines">
+            <h2>Ticket Booking Guidelines</h2>
+
+            <div class="guidelines-grid">
+
+                <div class="guideline-card">
+                    <h3>Ticket Verification</h3>
+                    <p>Carry a valid ticket for entry into the stadium.</p>
+                </div>
+
+                <div class="guideline-card">
+                    <h3>ID Proof Requirement</h3>
+                    <p>Carry a valid government-issued photo ID.</p>
+                </div>
+
+                <div class="guideline-card">
+                    <h3>Prohibited Items</h3>
+                    <p>Follow stadium security rules and prohibited-item guidelines.</p>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>© 2026 IPL Ticket Booking Portal. Academic Project.</p>
+        <p>Designed for learning purposes.</p>
+    </footer>
+
+    <!-- TOAST MESSAGE -->
+    <div id="toast" class="toast"></div>
+
+</body>
+</html>

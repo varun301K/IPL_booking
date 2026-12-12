@@ -1,0 +1,272 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6fa;
+    color: #172554;
+}
+
+#root {
+    width: 100%;
+    min-height: 100vh;
+}
+
+/* NAVBAR */
+
+.navbar {
+    width: 100%;
+    background: #101b3d;
+    color: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #facc15;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    color: #facc15;
+}
+
+/* HERO */
+
+.hero {
+    background: linear-gradient(120deg, #101b3d, #60409b);
+    color: white;
+    text-align: center;
+    padding: 110px 20px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    margin-bottom: 25px;
+    font-size: 17px;
+}
+
+.btn {
+    display: inline-block;
+    background: #facc15;
+    color: #101b3d;
+    padding: 13px 25px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* SECTIONS */
+
+.section {
+    padding: 65px 7%;
+    text-align: center;
+}
+
+.section h1 {
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+/* MATCH CARDS */
+
+.matches-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.match-card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.10);
+    transition: transform 0.3s;
+}
+
+.match-card:hover {
+    transform: translateY(-5px);
+}
+
+.match-card h2 {
+    color: #172554;
+    margin-bottom: 15px;
+}
+
+.match-card p {
+    margin: 12px 0;
+}
+
+.match-card button {
+    background: #facc15;
+    color: #101b3d;
+    border: none;
+    border-radius: 6px;
+    padding: 12px 22px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.match-card button:hover {
+    background: #eab308;
+}
+
+/* BOOKING */
+
+#booking {
+    background: white;
+    min-height: 200px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 650px) {
+    .navbar {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        padding: 75px 20px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .matches-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* REACT BOOKING FORM */
+
+.booking-section {
+    background: #ffffff;
+}
+
+.booking-form {
+    max-width: 550px;
+    margin: auto;
+    padding: 30px;
+    background: #f4f6fa;
+    border-radius: 12px;
+    text-align: left;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.08);
+}
+
+.booking-form label {
+    display: block;
+    margin: 15px 0 8px;
+    font-weight: bold;
+}
+
+.booking-form input,
+.booking-form select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.price-summary {
+    background: white;
+    padding: 20px;
+    margin-top: 25px;
+    border-radius: 8px;
+}
+
+.price-summary h3,
+.price-summary p {
+    margin-bottom: 12px;
+}
+
+.price-summary h2 {
+    color: #b77900;
+}
+
+.confirm-btn {
+    width: 100%;
+    margin-top: 20px;
+    padding: 14px;
+    background: #facc15;
+    border: none;
+    border-radius: 7px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.confirm-btn:hover {
+    background: #eab308;
+}
+
+.booking-message {
+    margin-top: 15px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.table-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+th, td {
+    padding: 14px;
+    border: 1px solid #ddd;
+}
+
+th {
+    background: #101b3d;
+    color: white;
+}
+
+.footer {
+    background: #101b3d;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+@media (max-width: 600px) {
+    .booking-form {
+        padding: 20px;
+    }
+}

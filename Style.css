@@ -1,0 +1,344 @@
+
+/* ACTIVITY 2: CSS STYLING */
+
+/* Theme Variables */
+:root {
+    --primary: #111a35;
+    --secondary: #283c70;
+    --accent: #ffb52e;
+    --background: #f4f6fb;
+    --text: #202943;
+    --white: #ffffff;
+    --border: #dddddd;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+/* Navigation - Flexbox */
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: var(--primary);
+    color: var(--white);
+    padding: 18px 7%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    color: var(--accent);
+    font-size: 26px;
+}
+
+nav {
+    display: flex;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: var(--white);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: var(--accent);
+}
+
+/* Hero Section */
+.hero {
+    min-height: 420px;
+    padding: 100px 7%;
+    text-align: center;
+    color: var(--white);
+
+    background: linear-gradient(
+        120deg,
+        #111a35,
+        #283c70,
+        #7040a4
+    );
+}
+
+.hero h1 {
+    font-size: clamp(30px, 5vw, 48px);
+    margin-bottom: 15px;
+}
+
+.hero p {
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    margin: 5px;
+    border: none;
+    border-radius: 7px;
+    background: var(--accent);
+    color: var(--primary);
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #ffd071;
+}
+
+.secondary {
+    background: var(--white);
+}
+
+/* Common Sections */
+.section {
+    padding: 55px 7%;
+}
+
+.section h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: var(--primary);
+}
+
+/* CSS Grid Cards */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.card {
+    background: var(--white);
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.card h3 {
+    color: var(--secondary);
+    margin-bottom: 12px;
+}
+
+.card ul {
+    padding-left: 22px;
+}
+
+.about-match {
+    margin-top: 22px;
+}
+
+/* Match Filter */
+#teamFilter {
+    padding: 11px;
+    margin: 12px 0 20px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+}
+
+/* Tables */
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+    background: var(--white);
+    border-radius: 10px;
+}
+
+table {
+    width: 100%;
+    min-width: 850px;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 14px;
+    text-align: center;
+    border-bottom: 1px solid var(--border);
+}
+
+th {
+    background: var(--primary);
+    color: var(--white);
+}
+
+tr:hover {
+    background: #f0f2f8;
+}
+
+.book-btn {
+    background: var(--accent);
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Booking Form and Summary - CSS Grid */
+.booking-layout {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 25px;
+    align-items: start;
+}
+
+.booking-layout label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+.booking-layout input,
+.booking-layout select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 6px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+}
+
+.summary {
+    border-top: 5px solid var(--accent);
+}
+
+.summary p {
+    padding: 12px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.summary h3 {
+    margin-top: 15px;
+}
+
+/* Guidelines */
+.note, #emptyMessage {
+    margin-top: 12px;
+    color: #666;
+}
+
+/* Footer */
+footer {
+    padding: 25px;
+    text-align: center;
+    background: var(--primary);
+    color: var(--white);
+}
+
+/* Activity 4: Toast */
+.toast {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: var(--primary);
+    color: white;
+    padding: 14px 22px;
+    border-radius: 8px;
+    opacity: 0;
+    transform: translateY(15px);
+    pointer-events: none;
+    transition: 0.3s;
+    z-index: 200;
+}
+
+.toast.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ACTIVITY 3: RESPONSIVE DESIGN */
+
+/* Tablet */
+@media (max-width: 850px) {
+
+    .booking-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .cards {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .navbar {
+        flex-direction: column;
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+
+    .navbar {
+        align-items: flex-start;
+    }
+
+    nav {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .hero {
+        padding: 70px 5%;
+    }
+
+    .section {
+        padding: 40px 5%;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .booking-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .card {
+        padding: 18px;
+    }
+}
+
+/* TOAST NOTIFICATION */
+
+.toast {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background: #172554;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 8px;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(20px);
+    transition: 0.3s ease;
+    z-index: 9999;
+}
+
+.toast.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
